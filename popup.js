@@ -1,7 +1,7 @@
-const HF_TOKEN = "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"; // 🔑 replace with your real key
+const HF_TOKEN = ""; 
 const HF_MODEL = "facebook/bart-large-cnn";
 
-// const HF_TOKEN = "hf_your_api_key_here"; // ⚠️ Do not use in production
+// const HF_TOKEN = "hf_your_api_key_here"; 
 
 document.getElementById("summarizeBtn").addEventListener("click", async () => {
   let [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
