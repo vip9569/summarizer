@@ -1,0 +1,13 @@
+{
+    "name":"Document Reader",
+    "description":"A chrome extension to summarize any documentation to provide help in reading and understanding",
+    "version":"1.0",
+    "manifest_version":3,
+    "permissions":["activeTab", "scripting"],
+    "host_permissions":[],
+    "action":{
+        "default_popup":"popup.html"
+    }
+
+
+}
